@@ -140,7 +140,7 @@ Recommendations are displayed on the dashboard and on the quiz results page, ada
 **Project:** EduGenie – Smart Personalized Learning Platform
 **Author:** [Deepa T]
 **Email:** support@edugenie.com
-**GitHub:** [https://github.com/yourusername/edugenie](https://github.com/yourusername/edugenie)
+**GitHub:** https://github.com/deepathiruvengadam154-dev/EduGenie
 
 ##LIVE DEMO LINK
 https://edugenie-personalize-15ld.bolt.host/#
